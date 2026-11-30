@@ -14,27 +14,6 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: 'design',
-    label: 'Design',
-    skills: [
-      { name: 'Figma', tag: 'Design tool', description: 'Interface & prototyping design', color: '#a259ff', short: 'Fg' },
-      { name: 'Framer', tag: 'Prototyping', description: 'Interactive, code-backed prototypes', color: '#0055ff', short: 'Fr' },
-      { name: 'SolidWorks', tag: 'CAD', description: '3D modeling for physical prototypes', color: '#cc0000', short: 'SW' },
-    ],
-  },
-  {
-    id: 'research',
-    label: 'Research',
-    skills: [
-      { name: 'User Interviews', tag: 'Research method', description: 'Qualitative insight gathering', color: '#4f8a3a', short: 'Int' },
-      { name: 'Usability Testing', tag: 'Research method', description: 'Task-based evaluation', color: '#3e7c9c', short: 'UT' },
-      { name: 'Surveys', tag: 'Research method', description: 'Quantitative feedback at scale', color: '#f2617e', short: 'Sv' },
-      { name: 'A/B Testing', tag: 'Research method', description: 'Comparative experiments', color: '#6f6d70', short: 'AB' },
-      { name: 'f4', tag: 'Qualitative coding', description: 'Transcription & thematic coding of interviews', color: '#2a9d8f', short: 'f4' },
-      { name: 'Motivation', tag: 'Research method', description: 'Understanding what drives user behavior and engagement', color: '#e07a5f', short: 'Mo' },
-    ],
-  },
-  {
     id: 'behavior-science',
     label: 'Behavior Science',
     skills: [
@@ -47,6 +26,15 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
+    id: 'design',
+    label: 'Design',
+    skills: [
+      { name: 'Figma', tag: 'Design tool', description: 'Interface & prototyping design', color: '#a259ff', short: 'Fg' },
+      { name: 'Framer', tag: 'Prototyping', description: 'Interactive, code-backed prototypes', color: '#0055ff', short: 'Fr' },
+      { name: 'SolidWorks', tag: 'CAD', description: '3D modeling for physical prototypes', color: '#cc0000', short: 'SW' },
+    ],
+  },
+  {
     id: 'management',
     label: 'Management',
     skills: [
@@ -54,6 +42,18 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Jira', tag: 'Project tool', description: 'Sprint & ticket tracking', color: '#0052cc', short: 'Ji' },
       { name: 'Stakeholder Comms', tag: 'Leadership', description: 'Cross-functional alignment', color: '#f2617e', short: 'Sh' },
       { name: 'OKRs', tag: 'Strategy', description: 'Goal-setting & measurement', color: '#3e7c9c', short: 'OK' },
+    ],
+  },
+  {
+    id: 'research',
+    label: 'Research',
+    skills: [
+      { name: 'User Interviews', tag: 'Research method', description: 'Qualitative insight gathering', color: '#4f8a3a', short: 'Int' },
+      { name: 'Usability Testing', tag: 'Research method', description: 'Task-based evaluation', color: '#3e7c9c', short: 'UT' },
+      { name: 'Surveys', tag: 'Research method', description: 'Quantitative feedback at scale', color: '#f2617e', short: 'Sv' },
+      { name: 'A/B Testing', tag: 'Research method', description: 'Comparative experiments', color: '#6f6d70', short: 'AB' },
+      { name: 'f4', tag: 'Qualitative coding', description: 'Transcription & thematic coding of interviews', color: '#2a9d8f', short: 'f4' },
+      { name: 'Motivation', tag: 'Research method', description: 'Understanding what drives user behavior and engagement', color: '#e07a5f', short: 'Mo' },
     ],
   },
   {
