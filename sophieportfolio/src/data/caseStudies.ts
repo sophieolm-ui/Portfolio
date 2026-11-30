@@ -969,6 +969,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     sections: [
       {
         facts: [
+          { label: 'My role', text: 'Project Manager & Research Lead' },
           { label: 'Partner', text: 'Jeppesen ForeFlight' },
           { label: 'Duration', text: '6 months' },
           { label: 'Program', text: 'University of Washington HCDE Capstone' },
@@ -994,7 +995,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: 'Research',
         paragraphs: [
-          'After extensive research and a survey of 26 general aviation (GA) pilots who use ForeFlight, we conducted 9 interviews. This process was extremely eye-opening.',
+          'As research lead, I planned and ran our research process — after extensive research and a survey of 26 general aviation (GA) pilots who use ForeFlight, I led 9 interviews. This process was extremely eye-opening.',
         ],
         stats: [
           { value: '26', label: 'Survey responses' },
@@ -1014,12 +1015,17 @@ export const caseStudies: Record<string, CaseStudy> = {
             text: 'I would hope the app verifies it… people can say they’ve flown a ton of hours but they really haven’t.',
             attribution: 'P2',
           },
+          { text: 'I honestly really like the idea of having it specifically as a separate app.', attribution: 'P1' },
+          {
+            text: 'ForeFlight already has a lot… it could be distracting, especially while you’re up in the air.',
+            attribution: 'P2',
+          },
         ],
       },
       {
         heading: 'Ideation & Prototyping',
         paragraphs: [
-          'To design a usable, helpful prototype, we created an ideation matrix with 25+ unique ideas, conducted 5 concept and usability tests, and ran 3 rounds of prototyping.',
+          'As project manager, I guided our team through an ideation matrix with 25+ unique ideas, and I led 5 concept and usability tests across 3 rounds of prototyping.',
         ],
         stats: [
           { value: '25+', label: 'Unique ideas' },
@@ -1059,11 +1065,15 @@ export const caseStudies: Record<string, CaseStudy> = {
             note: '80.8% of pilots share local knowledge with peers.',
           },
         ],
+        quotes: [
+          { text: 'I found it helpful, but I want more information… I could DM them and get more.', attribution: 'P1' },
+          { text: 'If I wanted to ask a question I would probably use DMs.', attribution: 'P2' },
+        ],
       },
       {
         heading: 'Handoff & Outcome',
         paragraphs: [
-          'We had our final meeting with ForeFlight and handed off our research and prototype to them. They are looking into how they might incorporate it into their current design system.',
+          'As project manager, I led our final handoff meeting with ForeFlight, presenting our research and prototype to them. They are looking into how they might incorporate it into their current design system.',
           'It was a rewarding experience getting to present our project at the University of Washington Human Centered Design & Engineering Capstone Showcase.',
         ],
         video: {
