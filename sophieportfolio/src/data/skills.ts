@@ -20,7 +20,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Figma', tag: 'Design tool', description: 'Interface & prototyping design', color: '#a259ff', short: 'Fg' },
       { name: 'Sketch', tag: 'Design tool', description: 'UI design & component systems', color: '#f7b500', short: 'Sk' },
       { name: 'Framer', tag: 'Prototyping', description: 'Interactive, code-backed prototypes', color: '#0055ff', short: 'Fr' },
-      { name: 'Illustrator', tag: 'Visual design', description: 'Iconography & brand assets', color: '#ff9a00', short: 'Ai' },
+      { name: 'SolidWorks', tag: 'CAD', description: '3D modeling for physical prototypes', color: '#cc0000', short: 'SW' },
     ],
   },
   {
@@ -31,6 +31,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Usability Testing', tag: 'Research method', description: 'Task-based evaluation', color: '#3e7c9c', short: 'UT' },
       { name: 'Surveys', tag: 'Research method', description: 'Quantitative feedback at scale', color: '#f2617e', short: 'Sv' },
       { name: 'A/B Testing', tag: 'Research method', description: 'Comparative experiments', color: '#6f6d70', short: 'AB' },
+      { name: 'f4', tag: 'Qualitative coding', description: 'Transcription & thematic coding of interviews', color: '#2a9d8f', short: 'f4' },
     ],
   },
   {
