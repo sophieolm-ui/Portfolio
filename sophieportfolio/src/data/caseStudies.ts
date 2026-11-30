@@ -879,7 +879,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         heading: 'Usability Testing',
         paragraphs: [
-          'After the app shipped, I went back and sat down with existing customers and users already using Sensigo day to day — watching how they actually worked through the app, where they hesitated, and where existing features fell short. That feedback was used to tweak and refine those features.',
+          "After the app was made available, I went back and sat down with some of Sensigo's existing customers and users who already use the platform day to day. I conducted usability tests with them, watching how they actually worked through the webapp, where they hesitated, and where existing features fell short. That feedback was used to tweak and refine those features. This is an area that was very fruitful, and given more time I would have loved to work on it further.",
         ],
         stats: [{ value: '5', label: 'Usability tests' }],
       },
