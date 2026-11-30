@@ -31,6 +31,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Surveys', tag: 'Research method', description: 'Quantitative feedback at scale', color: '#f2617e', short: 'Sv' },
       { name: 'A/B Testing', tag: 'Research method', description: 'Comparative experiments', color: '#6f6d70', short: 'AB' },
       { name: 'f4', tag: 'Qualitative coding', description: 'Transcription & thematic coding of interviews', color: '#2a9d8f', short: 'f4' },
+      { name: 'Motivation', tag: 'Research method', description: 'Understanding what drives user behavior and engagement', color: '#e07a5f', short: 'Mo' },
     ],
   },
   {
@@ -41,6 +42,8 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Cognitive Psychology', tag: 'Psychology', description: 'Mental models, heuristics & biases', color: '#f15bb5', short: 'Cg' },
       { name: 'Nudge Theory', tag: 'Psychology', description: 'Choice architecture & defaults', color: '#00bbf9', short: 'Nd' },
       { name: 'Habit Formation', tag: 'Psychology', description: 'Hooks, loops & behavior change', color: '#00c49a', short: 'Hb' },
+      { name: 'COM-B', tag: 'Behavior framework', description: 'Capability, Opportunity & Motivation model for behavior change', color: '#ff6b35', short: 'CB' },
+      { name: 'ACT', tag: 'Behavior framework', description: 'Acceptance & commitment-based approach to behavior change', color: '#118ab2', short: 'AC' },
     ],
   },
   {
@@ -65,9 +68,3 @@ export const skillCategories: SkillCategory[] = [
   },
 ]
 
-// Skills that only float in the draggable "Skill playground" canvas, without
-// a home in any of the tabbed category grids above.
-export const playgroundExtras: Skill[] = [
-  { name: 'COM-B', tag: 'Behavior framework', description: 'Capability, Opportunity & Motivation model for behavior change', color: '#ff6b35', short: 'CB' },
-  { name: 'ACT', tag: 'Behavior framework', description: 'Acceptance & commitment-based approach to behavior change', color: '#118ab2', short: 'AC' },
-]

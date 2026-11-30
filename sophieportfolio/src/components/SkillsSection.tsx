@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { skillCategories, playgroundExtras } from '../data/skills'
+import { skillCategories } from '../data/skills'
 import { SectionLabel } from './SectionLabel'
 import { useReveal } from '../hooks/useReveal'
 import { useDraggableChip } from '../hooks/useDraggableChip'
 
-const allSkills = [...skillCategories.flatMap((c) => c.skills), ...playgroundExtras]
+const allSkills = skillCategories.flatMap((c) => c.skills)
 
 // fixed scatter layout so chips don't overlap on load
 const positions = [
