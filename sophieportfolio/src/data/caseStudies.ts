@@ -825,7 +825,7 @@ export const caseStudies: Record<string, CaseStudy> = {
   sensigo: {
     tagline: 'Voice-first repair documentation for automotive technicians',
     intro:
-      'I created Sensigo, a mobile app that helps automotive technicians view repair plans and efficiently document their work using voice notes — reducing manual data entry and improving the accuracy of service documentation for warranty and compliance.',
+      'While working for Sensigo, an AI startup that helps automotive technicians view repair plans and efficiently document their work. I created their mobile app which also introduced voice notes! Voice notes would help reduce manual data entry and improve the accuracy of service documentation for warranty and compliance.',
     sections: [
       {
         facts: [
