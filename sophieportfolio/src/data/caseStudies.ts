@@ -1089,10 +1089,6 @@ export const caseStudies: Record<string, CaseStudy> = {
             note: '80.8% of pilots share local knowledge with peers.',
           },
         ],
-        quotes: [
-          { text: 'I found it helpful, but I want more information… I could DM them and get more.', attribution: 'P1' },
-          { text: 'If I wanted to ask a question I would probably use DMs.', attribution: 'P2' },
-        ],
       },
       {
         heading: 'Handoff & Outcome',
