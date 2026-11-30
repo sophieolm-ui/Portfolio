@@ -842,6 +842,22 @@ export const caseStudies: Record<string, CaseStudy> = {
         paragraphs: [
           'Working from two user personas and a journey map, we weighed a few concepts — a companion app, trailside signage, winterized pedal-operated fountains — and landed on a mobile app that locates fountains, plans routes around them, and surfaces maintenance status. We iterated through low-, mid-, and high-fidelity prototypes across two rounds of usability testing with real trail runners, refining things like distance display, route planning, and a compass based on their feedback.',
         ],
+        image: '/images/projects/trailflow/customer-journey.jpg',
+        imageAlt: 'Customer journey map across awareness, consideration, activity, after, and post-thoughts phases',
+        imageCaption: 'Customer journey map',
+        imageMaxWidth: 900,
+      },
+      {
+        image: '/images/projects/trailflow/information-architecture.jpg',
+        imageAlt: 'Information architecture diagram showing the app structure from home page to location, routes, and settings',
+        imageCaption: 'Information architecture',
+        imageMaxWidth: 640,
+      },
+      {
+        image: '/images/projects/trailflow/mid-fidelity.jpg',
+        imageAlt: 'Mid-fidelity prototype screens for the map, maintenance reporting, and settings flows',
+        imageCaption: 'Mid-fidelity prototype',
+        imageMaxWidth: 800,
       },
       {
         heading: 'Outcome',
