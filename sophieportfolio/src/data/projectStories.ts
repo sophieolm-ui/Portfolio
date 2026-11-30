@@ -47,24 +47,32 @@ export const projectStories: Record<string, ProjectStory> = {
         paragraphs: [
           'Most Hungarian culture festivals run for one day and wrap up by early evening — great for families, less so for anyone who wants a night out. I designed a three-day festival that keeps performances, food, and craft running into the evening, so it works for a 9-year-old with her mom and a 20-year-old with her friends alike.',
         ],
+        image: '/images/projects/city/poster.jpg',
+        imageAlt: 'Final City Hungarian Culture Festival poster with lineup, dates, and workshop schedule',
       },
       {
         heading: 'Finding the gap',
         paragraphs: [
           'I compared three real Hungarian festivals around the world — in Tokyo, Virginia, and Florida — and built three personas around who they actually serve: a child, a mother reconnecting with her roots, and a college student curious about a culture that isn’t her own. The festival I designed sits in the overlap: free to attend, easy to reach, with hands-on workshops for kids and a lineup that holds up after dark.',
         ],
+        image: '/images/projects/city/moodboard.jpg',
+        imageAlt: 'Mood board of Hungarian folk dancers, embroidery, the coat of arms, and Budapest landmarks',
       },
       {
         heading: 'A visual identity, start to finish',
         paragraphs: [
           'The identity centers on a paper airplane mark paired with a curled script wordmark — a nod to travel and discovery — carried through a tetradic palette of red, green, light blue, and purple that nods to the Hungarian flag while staying playful and accessible (7:1 contrast on the red, 5.99:1 on the green). From there it extends into a festival poster, wayfinding signage, and a full campus map.',
         ],
+        image: '/images/projects/city/wordmark.jpg',
+        imageAlt: 'The City wordmark, logomark, and color iterations in black, yellow, and red',
       },
       {
         heading: 'The app',
         paragraphs: [
           'The companion app focuses on one flow: browsing and buying festival merch. An opening animation connects the wordmark to the nav icon, a critique that pushed the design toward more cohesion between screens. Usability feedback also trimmed the merch grid from three items a row to two, after early testers found it overwhelming.',
         ],
+        image: '/images/projects/city/mobile-interface.jpg',
+        imageAlt: 'High-fidelity mobile screens for login, merch browsing, cart, and checkout',
       },
     ],
     palette: [

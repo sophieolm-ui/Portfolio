@@ -657,12 +657,16 @@ export const caseStudies: Record<string, CaseStudy> = {
         paragraphs: [
           'I wanted to convey a feeling of travel, adventure, and fun. To accomplish this, I chose a paper airplane mark alongside a script wordmark — the plane’s curly, looping path echoes the wordmark’s curly font, especially in the descender of the "y."',
         ],
+        image: '/images/projects/city/wordmark.jpg',
+        imageAlt: 'The City wordmark, logomark, and color iterations in black, yellow, and red',
       },
       {
         heading: 'Mood Board',
         paragraphs: [
           'I chose a variety of images that represent Hungarian culture — embroidery, traditional outfits, the coat of arms, and folk art — and wanted to carry most of these colors through into the festival itself.',
         ],
+        image: '/images/projects/city/moodboard.jpg',
+        imageAlt: 'Mood board of Hungarian folk dancers, embroidery, the coat of arms, and Budapest landmarks',
       },
       {
         heading: 'Colors',
@@ -706,6 +710,8 @@ export const caseStudies: Record<string, CaseStudy> = {
           { label: 'Wordmark font', text: 'Taprom' },
           { label: 'Pairing font', text: 'Cormorant' },
         ],
+        image: '/images/projects/city/typography.jpg',
+        imageAlt: 'The Taprom wordmark font and Cormorant pairing font specimens',
       },
       {
         heading: 'Festival Poster',
@@ -713,36 +719,51 @@ export const caseStudies: Record<string, CaseStudy> = {
           'I chose to use my wordmark font, Taprom, for headlines and dates, and Cormorant for the rest.',
           'I used size and spacing to convey importance — size mattered most. I also used angles to add movement, and boldness to help convey hierarchy.',
         ],
+        image: '/images/projects/city/poster.jpg',
+        imageAlt: 'Final City Hungarian Culture Festival poster with lineup, dates, and workshop schedule',
       },
       {
         heading: 'Festival Signage',
         paragraphs: [
           'For my signage, I chose primary directional signage because good directions are crucial for a festival spread out across campus. I designed a directions banner for 15th Ave NE that follows the color theme and incorporates the paper plane from the wordmark.',
         ],
+        image: '/images/projects/city/signage.jpg',
+        imageAlt: 'Mockup of the City directional signage banner placed on 15th Ave NE',
+        imageMaxWidth: 560,
       },
       {
         heading: 'Festival Map',
         paragraphs: [
           'I designed a map using the festival’s color scheme and venues, using circles to label its important aspects. Color draws attention to key points, and everything is labeled as clearly as possible to help colorblind visitors navigate.',
         ],
+        image: '/images/projects/city/map.jpg',
+        imageAlt: 'Festival map of the University of Washington campus with numbered venues and landmarks',
+        imageMaxWidth: 420,
       },
       {
         heading: 'UI Style Tile',
         paragraphs: [
           'I used one primary and one secondary color so the primary colors would pop, avoiding red and green together due to color blindness and the stop-and-go signals they convey. For secondary buttons, I kept the same color borders for focused and active states for consistency. For text, I used yellow for errors so it would differ significantly from the other colors.',
         ],
+        image: '/images/projects/city/ui-style-tile.jpg',
+        imageAlt: 'UI style tile showing primary and secondary button states and text field states',
       },
       {
         heading: 'User Flow',
         paragraphs: [
           'My user flow follows my persona Julia, who is purchasing merch for her family before the festival. I chose a merch-purchasing flow to get more practice prototyping in Figma — the flow allows the user to constantly change their mind about purchasing along the way.',
         ],
+        image: '/images/projects/city/userflow.jpg',
+        imageAlt: 'Flowchart of the merch-purchasing user flow, from browsing to checkout',
+        imageMaxWidth: 900,
       },
       {
         heading: 'Wireframes and User Testing',
         paragraphs: [
           'I made several interfaces showing shopping for merch and adding it to a cart at the City Festival, including a page where you can see the merch up close — a critique I received in class.',
         ],
+        image: '/images/projects/city/wireframes.jpg',
+        imageAlt: 'Greyscale wireframes for login, home, categories, buy, cart, and checkout screens',
       },
       {
         heading: 'Mobile Interface',
@@ -751,6 +772,9 @@ export const caseStudies: Record<string, CaseStudy> = {
           'My initial design showed more merch per row, which drew feedback that it was hard to see everything and felt overwhelming — so I reduced each row to 2 items. I was also told there was a disconnect between the wordmark and the arrow at the top of each screen, so I designed an animation connecting the two.',
           'For the overall design, I prioritized simplicity by breaking content into several screens, kept the primary colors true to the Hungarian flag, and carried the arrow mark and cream background across every screen for consistency.',
         ],
+        image: '/images/projects/city/mobile-interface.jpg',
+        imageAlt: 'High-fidelity mobile screens for login, merch browsing, cart, and checkout',
+        imageMaxWidth: 900,
       },
       {
         heading: 'Final Prototype',
