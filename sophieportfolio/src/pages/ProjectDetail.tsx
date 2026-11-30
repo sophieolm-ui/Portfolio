@@ -154,15 +154,32 @@ export function ProjectDetail() {
                       <div className="case-study__card" key={card.title}>
                         <h3>{card.title}</h3>
                         {card.subtitle && <p className="case-study__card-subtitle">{card.subtitle}</p>}
-                        <dl className="case-study__facts">
-                          {card.facts.map((fact) => (
-                            <div className="case-study__fact" key={fact.label}>
-                              <dt>{fact.label}</dt>
-                              <dd>{fact.text}</dd>
-                            </div>
-                          ))}
-                        </dl>
+                        {card.text && <p className="case-study__card-text">{card.text}</p>}
+                        {card.note && <p className="case-study__card-note">{card.note}</p>}
+                        {card.facts && (
+                          <dl className="case-study__facts">
+                            {card.facts.map((fact) => (
+                              <div className="case-study__fact" key={fact.label}>
+                                <dt>{fact.label}</dt>
+                                <dd>{fact.text}</dd>
+                              </div>
+                            ))}
+                          </dl>
+                        )}
                       </div>
+                    ))}
+                  </div>
+                )}
+
+                {section.quotes && (
+                  <div className="case-study__quotes">
+                    {section.quotes.map((quote, k) => (
+                      <p className="case-study__quote" key={k}>
+                        <span className="case-study__quote-text">“{quote.text}”</span>
+                        {quote.attribution && (
+                          <span className="case-study__quote-attribution"> ({quote.attribution})</span>
+                        )}
+                      </p>
                     ))}
                   </div>
                 )}

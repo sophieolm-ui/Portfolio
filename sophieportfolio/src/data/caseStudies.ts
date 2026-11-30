@@ -6,7 +6,11 @@ export interface CaseStudyFact {
 export interface CaseStudyCard {
   title: string
   subtitle?: string
-  facts: CaseStudyFact[]
+  facts?: CaseStudyFact[]
+  /** Plain description text, as an alternative to `facts` for a simpler card. */
+  text?: string
+  /** A short italicized research callout shown under `text`, e.g. a stat or testing note. */
+  note?: string
 }
 
 export interface CaseStudyTable {
@@ -34,6 +38,8 @@ export interface CaseStudySection {
     title?: string
     items: string[]
   }
+  /** Short participant/interview quotes shown as speech-bubble callouts. */
+  quotes?: { text: string; attribution?: string }[]
   links?: { label: string; href: string; primary?: boolean }[]
   table?: CaseStudyTable
   cards?: CaseStudyCard[]
@@ -968,7 +974,11 @@ export const caseStudies: Record<string, CaseStudy> = {
           { label: 'Program', text: 'University of Washington HCDE Capstone' },
         ],
         links: [
-          { label: 'Full case study & research deck', href: 'https://foreflightsocial.framer.website/', primary: true },
+          {
+            label: 'Full case study & research deck',
+            href: 'https://foreflightsocial.framer.website/process',
+            primary: true,
+          },
         ],
       },
       {
@@ -998,6 +1008,13 @@ export const caseStudies: Record<string, CaseStudy> = {
             'GA pilots want peer insights that go beyond what ForeFlight already provides, especially for non-standard or specific topic information.',
           ],
         },
+        quotes: [
+          { text: 'I would want credibility. 100%.', attribution: 'P1' },
+          {
+            text: 'I would hope the app verifies it… people can say they’ve flown a ton of hours but they really haven’t.',
+            attribution: 'P2',
+          },
+        ],
       },
       {
         heading: 'Ideation & Prototyping',
@@ -1009,24 +1026,37 @@ export const caseStudies: Record<string, CaseStudy> = {
           { value: '5', label: 'Concept & usability tests' },
           { value: '3', label: 'Rounds of prototyping' },
         ],
+        image: '/images/projects/foreflight/wireframes.jpg',
+        imageAlt: 'Low-fidelity wireframes for the Forums, Map, Direct Messages, Profile, and Settings screens',
       },
       {
         heading: 'The Solution',
-        paragraphs: ['Our final prototype consists of three main features:'],
-      },
-      {
-        facts: [
+        paragraphs: ['Our final prototype consists of five core features:'],
+        cards: [
           {
-            label: 'Map',
-            text: 'Airport-specific tips and local context from pilots who have flown there before.',
+            title: 'Verified pilot profiles',
+            text: 'Linked to ForeFlight accounts. Displays certificates, ratings, hours, and aircraft types. Verification pathway for credentials.',
+            note: 'All 9 interviews raised credibility unprompted.',
           },
           {
-            label: 'Profile',
-            text: 'Displays pilot credentials, experience, and verification signals to help users judge credibility.',
+            title: 'Interest-based communities',
+            text: 'Organized by aircraft type, aerobatics, and more. Upvoting, reporting, and moderation for content quality.',
+            note: 'Usability testing: niche beats general forums.',
           },
           {
-            label: 'Forum',
-            text: 'Lets pilots curate forums tailored to their experience level, aircraft type, and flying interests.',
+            title: 'Friends & discovery',
+            text: 'Searchable pilot directories within communities. Optional location sharing showing where friends are flying.',
+            note: 'Usability testing: discovery critically underdeveloped.',
+          },
+          {
+            title: 'Direct messaging',
+            text: '1:1 and group messaging. Mute, pin, and block controls.',
+            note: 'All concept testing participants preferred DMs.',
+          },
+          {
+            title: 'Airport knowledge map',
+            text: 'Peer-contributed notes on any local knowledge for that airport/area.',
+            note: '80.8% of pilots share local knowledge with peers.',
           },
         ],
       },
